@@ -2,5 +2,5 @@
 2. [General Analysis](https://github.com/SalvaBernades/Sorcer-Striker/wiki/General-Analysis)
 3. [Design](https://github.com/SalvaBernades/Sorcer-Striker/wiki/Design)
 4. [UI](https://github.com/SalvaBernades/Sorcer-Striker/wiki/UI)
-5. [Audio](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/Audio)
-6. [Art](https://github.com/joanmarquesbesses/Sorcer-Striker/wiki/Art)
+5. [Audio](https://github.com/SalvaBernades/Sorcer-Striker/wiki/Audio)
+6. [Art](https://github.com/SalvaBernades/Sorcer-Striker/wiki/Art)
